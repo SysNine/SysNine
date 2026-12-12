@@ -1,6 +1,3 @@
-<!-- Header Banner: To use a custom local banner, place it at ./assets/banner.gif, uncomment the next line, and remove the capsule-render img below -->
-<!-- <p align="center"><img src="./assets/banner.gif" alt="SysNine Banner" width="100%" /></p> -->
-
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=210&section=header&text=SysNine&fontSize=72&fontColor=c0caf5&fontAlignY=38&animation=fadeIn"
@@ -8,6 +5,8 @@
     width="100%"
   />
 </p>
+<!-- Custom Banner: To use a local banner, drop ./assets/banner.gif in assets/, uncomment the line below, and remove the capsule-render img above -->
+<!-- <p align="center"><img src="./assets/banner.gif" alt="SysNine Banner" width="100%" /></p> -->
 
 <p align="center">
   <a href="https://github.com/SysNine">
@@ -52,12 +51,12 @@
 
 <p align="center">
   <img
-    height="168"
+    width="49%"
     src="https://github-readme-stats.vercel.app/api?username=SysNine&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&ring_color=9ece6a"
     alt="SysNine GitHub Stats"
   />
   <img
-    height="168"
+    width="47%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=SysNine&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7"
     alt="SysNine Top Languages"
   />
