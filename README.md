@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/SysNine">
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=Cybersecurity+%26+Systems;Linux+%26+Docker+Homelabs;CI%2FCD+%26+Automation;Game+Modding+%26+Tooling"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=520&lines=Cybersecurity+%26+Systems;Linux+%26+Docker+Homelabs;CI%2FCD+%26+Automation;IT+Infrastructure+%26+Security+Automation"
       alt="SysNine Focus Areas"
     />
   </a>
@@ -40,7 +40,7 @@
   <img src="https://img.shields.io/badge/-Docker-1a1b26?style=for-the-badge&logo=docker&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Docker" />
   <img src="https://img.shields.io/badge/-Bash-1a1b26?style=for-the-badge&logo=gnubash&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Bash" />
   <img src="https://img.shields.io/badge/-Python-1a1b26?style=for-the-badge&logo=python&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Python" />
-  <img src="https://img.shields.io/badge/-C++-1a1b26?style=for-the-badge&logo=cplusplus&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="C++" />
+  <img src="https://img.shields.io/badge/-PowerShell-1a1b26?style=for-the-badge&logo=powershell&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="PowerShell" />
   <img src="https://img.shields.io/badge/-GitHub%20Actions-1a1b26?style=for-the-badge&logo=githubactions&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/-Tailscale-1a1b26?style=for-the-badge&logo=tailscale&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Tailscale" />
 </p>
