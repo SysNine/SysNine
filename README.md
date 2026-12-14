@@ -29,7 +29,7 @@
 - **Linux Infrastructure:** Hardening systems, kernel/OS tuning, and reproducible setups across bare-metal and containerized environments.
 - **Self-Hosted Services:** Building and maintaining Docker-based homelabs, private mesh networking, and automated backup pipelines.
 - **Security Tooling:** Exploring systems security, defensive auditing, automation scripts, and clean CI/CD workflows.
-- **Game Modding & Tooling:** Tinkering with game internals, Wine/DXVK/compatibility tooling, and custom utilities.
+- **Windows Server & Active Directory:** Automating domain deployment, security hardening baselines, and compliance auditing with PowerShell and Python.
 
 ---
 
@@ -40,7 +40,7 @@
   <img src="https://img.shields.io/badge/-Docker-1a1b26?style=for-the-badge&logo=docker&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Docker" />
   <img src="https://img.shields.io/badge/-Bash-1a1b26?style=for-the-badge&logo=gnubash&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Bash" />
   <img src="https://img.shields.io/badge/-Python-1a1b26?style=for-the-badge&logo=python&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Python" />
-  <img src="https://img.shields.io/badge/-PowerShell-1a1b26?style=for-the-badge&logo=powershell&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/-PowerShell-1a1b26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzFhMWIyNiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNS44IDNIMjAuOEExLjcgMS43IDAgMCAxIDIyLjQ3IDUuMDNMMTkuNjcgMTkuMzNBMiAyIDAgMCAxIDE3LjcxIDIxSDMuMkExLjcgMS43IDAgMCAxIDEuNTMgMTguOTdMNC4zMyA0LjY3QTIgMiAwIDAgMSA1LjggM1pNNy42IDcuMkwxMy44IDEyTDYuNiAxNy4yTDUuMyAxNS41TDEwLjMgMTJMNi4zIDguOVpNMTEuNiAxNS42SDE3LjJWMTcuNkgxMS42WiIvPjwvc3ZnPg%3D%3D&color=1a1b26&labelColor=7aa2f7" alt="PowerShell" />
   <img src="https://img.shields.io/badge/-GitHub%20Actions-1a1b26?style=for-the-badge&logo=githubactions&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/-Tailscale-1a1b26?style=for-the-badge&logo=tailscale&logoColor=1a1b26&color=1a1b26&labelColor=7aa2f7" alt="Tailscale" />
 </p>
