@@ -47,6 +47,28 @@
 
 ---
 
+### Featured Project
+
+#### [**ad-forge**](https://github.com/SysNine/ad-forge)
+
+Active Directory deployment, hardening, and auditing toolkit for Windows Server 2022 homelabs (local Python web wizard + PowerShell automation).
+
+- **Hardening & Access Control:** 13 Windows Server 2022 hardening controls, tiered OU layout, and time-bound JIT Domain Admin grant/revoke with pre-change ACL/GPO snapshots.
+- **Auditability:** Structured JSONL audit logging (`logs/audit.jsonl`) with a Windows Application Event Log hook and filterable Audit Trail UI.
+- **Automated Verification:** Tested via GitHub Actions CI with `pytest` (33/33), `Bandit` (0 issues), `PSScriptAnalyzer` (0 findings), and `Pester v5.7.1` on Windows PowerShell 5.1 (8/8).
+
+<p align="center">
+  <a href="https://github.com/SysNine/ad-forge">
+    <img
+      src="https://raw.githubusercontent.com/SysNine/ad-forge/main/docs/screenshots/05-live-admin-console.png"
+      alt="AD-Forge Live Admin Console"
+      width="88%"
+    />
+  </a>
+</p>
+
+---
+
 ### GitHub Stats
 
 <p align="center">
